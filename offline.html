@@ -1,14 +1,20 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Desk Run | Anin</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#eaf7fb;color:#103242;font-family:Arial,sans-serif}main{position:relative;width:100%;height:100svh;min-height:320px}canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:manipulation}header{position:absolute;z-index:2;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(20px + env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) 20px max(24px,env(safe-area-inset-left))}a,button{font:inherit;color:inherit;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;cursor:pointer;text-decoration:none;padding:10px 12px;border-radius:8px}a:hover,button:hover{background:#d5eaf2}:focus-visible{outline:3px solid #d93699;outline-offset:3px}.scores{display:flex;gap:24px;font:600 15px monospace;font-variant-numeric:tabular-nums}.scores span{display:flex;gap:8px;align-items:center}.scores small{font:12px Arial;color:#486777}#pause{min-width:80px}button:disabled{visibility:hidden}.intro{position:absolute;z-index:1;top:24%;left:20px;right:20px;text-align:center;pointer-events:none}h1{font-size:clamp(40px,7vw,82px);letter-spacing:-3px;margin:0 0 12px;font-weight:800}.intro p{margin:0;color:#486777;font-size:16px}#jump{pointer-events:auto;background:#103242;color:#fff;margin-top:24px;padding:13px 30px;font-weight:700;border-radius:10px}#jump:hover{background:#215367}body[data-mode="running"] .intro{visibility:hidden}body[data-mode="paused"] #pause{visibility:hidden}footer{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:20px;right:20px;text-align:center;color:#486777;font-size:13px;pointer-events:none}#connection:empty{display:none}#connection{font-size:13px;margin:12px 0 0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:540px){header{padding:16px 12px;gap:4px}.scores{gap:10px;font-size:14px}.scores span{flex-direction:column;gap:3px}#pause{min-width:65px}.intro{top:25%}h1{letter-spacing:-2px}}@media(max-height:500px){.intro{top:20%}h1{font-size:36px;margin-bottom:6px}#jump{margin-top:10px;padding:8px 22px}footer{bottom:8px}}
-</style></head><body data-mode="ready"><main><canvas id="game" tabindex="0" role="img" aria-label="Desk Run. Jump over notebooks with Space, Arrow Up, or a tap. P pauses the game."></canvas><header><a id="retry" href="/" aria-label="Back to Anin’s website">← anin.</a><div class="scores"><span><small>SCORE</small><output id="score">0</output></span><span><small>BEST</small><output id="best">0</output></span></div><button id="pause" disabled>Pause</button></header><section class="intro"><h1 id="title">Desk Run<span style="color:#d93699">.</span></h1><p id="hint">A little break. A few notebooks to dodge.</p><button id="jump">Let’s Play</button><p id="connection"></p></section><p id="status" class="sr-only" role="status" aria-live="polite">Jump over the notebooks. Press Space or tap to start.</p><footer>Tap / Space / ↑ to jump · P to pause</footer><noscript>Enable JavaScript to play. <a href="/">Back to Anin’s website</a></noscript></main><script>
+@font-face{font-family:Hanken;src:url(/fonts/HankenGrotesk.ttf) format("truetype");font-weight:100 900;font-display:swap}
+
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#eaf7fb;color:#103242;font-family:Hanken,system-ui,sans-serif}main{position:relative;width:100%;height:100svh;min-height:320px}canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:manipulation}header{position:absolute;z-index:2;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(20px + env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) 20px max(24px,env(safe-area-inset-left))}a,button{font:inherit;color:inherit;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:0;background:none;cursor:pointer;text-decoration:none;padding:10px 12px;border-radius:8px}a:hover,button:hover{background:#d5eaf2}:focus-visible{outline:3px solid #d93699;outline-offset:3px}.scores{display:flex;gap:24px;font:600 15px monospace;font-variant-numeric:tabular-nums}.scores span{display:flex;gap:8px;align-items:center}.scores small{font:12px Arial;color:#486777}#pause{min-width:80px}button:disabled{visibility:hidden}.intro{position:absolute;z-index:1;top:24%;left:20px;right:20px;text-align:center;pointer-events:none}h1{font-size:clamp(40px,7vw,82px);letter-spacing:-3px;margin:0 0 12px;font-weight:800}.intro p{margin:0;color:#486777;font-size:16px}#jump{pointer-events:auto;background:#103242;color:#fff;margin-top:24px;padding:13px 30px;font-weight:700;border-radius:999px}#jump:hover{background:#215367}body[data-mode="running"] .intro{visibility:hidden}body[data-mode="paused"] #pause{visibility:hidden}footer{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:20px;right:20px;text-align:center;color:#486777;font-size:13px;pointer-events:none}#connection:empty{display:none}#connection{font-size:13px;margin:12px 0 0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:540px){header{padding:16px 12px;gap:4px}.scores{gap:10px;font-size:14px}.scores span{flex-direction:column;gap:3px}#pause{min-width:65px}.intro{top:25%}h1{letter-spacing:-2px}}@media(max-height:500px){.intro{top:20%}h1{font-size:36px;margin-bottom:6px}#jump{margin-top:10px;padding:8px 22px}footer{bottom:8px}}
+</style></head><body data-mode="ready"><main><canvas id="game" tabindex="0" role="img" aria-label="Desk Run. Jump over desk supplies with Space, Arrow Up, or a tap. P pauses the game."></canvas><header><a id="retry" href="/" aria-label="Back to Anin’s website">← anin.</a><div class="scores"><span><small>SCORE</small><output id="score">0</output></span><span><small>BEST</small><output id="best">0</output></span></div><button id="pause" disabled>Pause</button></header><section class="intro"><h1 id="title">Desk Run<span style="color:#d93699">.</span></h1><p id="hint"></p><button id="jump">Play</button><p id="connection"></p></section><p id="status" class="sr-only" role="status" aria-live="polite">Jump over the notebooks. Press Space or tap to start.</p><footer>Tap / Space / ↑ to jump · P to pause</footer><noscript>Enable JavaScript to play. <a href="/">Back to Anin’s website</a></noscript></main><script>
 (()=>{
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),jumpButton=document.getElementById('jump'),pauseButton=document.getElementById('pause'),status=document.getElementById('status'),scoreLabel=document.getElementById('score'),bestLabel=document.getElementById('best');
 let best=0;try{best=Number(localStorage.getItem('anin-dino-best'))||0;}catch{}bestLabel.textContent=best;
 let mode='ready',height=0,velocity=0,elapsed=0,obstacles=[],next=1.4,last=0,frame=0;let W=720,H=500,ground=350;
 function resize(){W=Math.max(420,innerWidth);H=Math.max(320,innerHeight);ground=Math.round(H*.72);const dpr=Math.min(devicePixelRatio||1,2);canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);if(mode==='running')pause();draw();}
 const title=document.getElementById('title'),hint=document.getElementById('hint');
-function draw(){ctx.clearRect(0,0,W,H);ctx.fillStyle='#eaf7fb';ctx.fillRect(0,0,W,H);ctx.fillStyle='#d8edf4';ctx.fillRect(0,ground,H+W,H-ground);ctx.strokeStyle='#b9dce9';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,ground);ctx.lineTo(W,ground);ctx.stroke();
+function draw(){ctx.clearRect(0,0,W,H);ctx.fillStyle='#eaf7fb';ctx.fillRect(0,0,W,H);ctx.fillStyle='#d3eaf3';
+for(let x=18;x<W;x+=32){
+  for(let dotY=18;dotY<ground;dotY+=32) ctx.fillRect(x,dotY,1.5,1.5);
+}
+ctx.fillStyle='#d8edf4';ctx.fillRect(0,ground,H+W,H-ground);ctx.strokeStyle='#b9dce9';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,ground);ctx.lineTo(W,ground);ctx.stroke();
 // Quiet stationery-like doodles sit outside the jumping lane.
 ctx.save();ctx.strokeStyle='#c2e0eb';ctx.lineWidth=2;ctx.lineCap='round';
 function cloud(x,y,size){ctx.beginPath();ctx.moveTo(x,y);ctx.bezierCurveTo(x-12*size,y,x-12*size,y-18*size,x+2*size,y-18*size);ctx.bezierCurveTo(x+5*size,y-42*size,x+36*size,y-42*size,x+42*size,y-20*size);ctx.bezierCurveTo(x+64*size,y-26*size,x+72*size,y,x+54*size,y);ctx.closePath();ctx.stroke();}
@@ -33,13 +39,54 @@ ctx.strokeStyle='#ae277b';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(110,y-31);c
 ctx.fillStyle='#103242';ctx.beginPath();ctx.ellipse(122,y-56,3.2,4.3,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(123,y-57.5,1.1,0,Math.PI*2);ctx.fill();
 ctx.fillStyle='#f5a2c9';ctx.beginPath();ctx.ellipse(128,y-47,4.8,2.8,-.2,0,Math.PI*2);ctx.fill();
 ctx.strokeStyle='#103242';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(130,y-51,3,0.25,1.7);ctx.stroke();ctx.restore();
-obstacles.forEach(o=>{ctx.fillStyle='#103242';ctx.fillRect(o.x,ground-o.h,o.w,o.h);ctx.fillStyle='#fff';ctx.fillRect(o.x+6,ground-o.h+4,o.w-9,o.h-8);ctx.fillStyle='#f0abd1';ctx.fillRect(o.x+10,ground-o.h+12,o.w-17,6);ctx.strokeStyle='#96c5d6';for(let j=25;j<o.h-5;j+=8){ctx.beginPath();ctx.moveTo(o.x+10,ground-o.h+j);ctx.lineTo(o.x+o.w-6,ground-o.h+j);ctx.stroke();}});
+obstacles.forEach(drawObstacle);
 }
-function finish(){mode='over';document.body.dataset.mode=mode;title.textContent='One More Run?';hint.textContent='Score '+Math.floor(elapsed*10)+' — you’ve got this.';pauseButton.disabled=true;jumpButton.textContent='Play Again';const score=Math.floor(elapsed*10);best=Math.max(best,score);bestLabel.textContent=best;try{localStorage.setItem('anin-dino-best',String(best));}catch{}status.textContent='You scored '+score+'. Tap Play Again for another try.';draw();}
-function tick(now){if(mode!=='running')return;const dt=Math.min((now-last)/1000,.035);last=now;elapsed+=dt;velocity-=1600*dt;height=Math.max(0,height+velocity*dt);if(height===0)velocity=0;const speed=Math.min(W<600?300:420,220+elapsed*4);next-=dt;if(next<=0){obstacles.push({x:W+30,w:29,h:40+Math.random()*12});next=1.35+Math.random()*.55;}obstacles.forEach(o=>o.x-=speed*dt);obstacles=obstacles.filter(o=>o.x+o.w>0);scoreLabel.textContent=Math.floor(elapsed*10);if(obstacles.some(o=>109>o.x+3&&82<o.x+o.w-3&&height<o.h-5)){finish();return;}draw();frame=requestAnimationFrame(tick);}
-function run(){mode='running';document.body.dataset.mode=mode;last=performance.now();pauseButton.disabled=false;pauseButton.textContent='Pause';jumpButton.textContent='Resume';status.textContent='Keep hopping! Tap or press Space to clear the notebooks.';cancelAnimationFrame(frame);frame=requestAnimationFrame(tick);}
+
+const supplies = [
+  {kind:'notebook', w:27, h:46},
+  {kind:'mug', w:41, h:32},
+  {kind:'books', w:58, h:27}
+];
+
+function drawObstacle(item) {
+  const {x,w,h,kind} = item;
+  const top = ground - h;
+  ctx.save();
+  ctx.translate(x,top);
+  ctx.fillStyle = '#103242';
+  if (kind === 'mug') {
+    ctx.strokeStyle = '#103242';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.ellipse(w-10,13,8,8,0,0,Math.PI*2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.roundRect(0,0,w-11,h,[2,2,8,8]);
+    ctx.fill();
+    ctx.fillStyle = '#f8cce3';
+    ctx.fillRect(4,4,w-19,4);
+  } else if (kind === 'books') {
+    for (let row=0; row<3; row++) {
+      const offset = row===1 ? 0 : 5;
+      ctx.fillStyle = row===1 ? '#ad327e' : '#103242';
+      ctx.fillRect(offset,row*9,w-5,9);
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(offset+4,row*9+2,w-13,4);
+    }
+  } else {
+    ctx.fillRect(0,0,w,h);
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(6,3,w-9,h-6);
+    ctx.fillStyle = '#f0abd1';
+    ctx.fillRect(9,10,w-15,6);
+  }
+  ctx.restore();
+}
+function finish(){mode='over';document.body.dataset.mode=mode;title.textContent='Run Complete';hint.textContent='Score '+Math.floor(elapsed*10);pauseButton.disabled=true;jumpButton.textContent='Play Again';const score=Math.floor(elapsed*10);best=Math.max(best,score);bestLabel.textContent=best;try{localStorage.setItem('anin-dino-best',String(best));}catch{}status.textContent='You scored '+score+'. Tap Play Again for another try.';draw();}
+function tick(now){if(mode!=='running')return;const dt=Math.min((now-last)/1000,.035);last=now;elapsed+=dt;velocity-=1600*dt;height=Math.max(0,height+velocity*dt);if(height===0)velocity=0;const speed=Math.min(W<600?300:420,220+elapsed*4);next-=dt;if(next<=0){obstacles.push({x:W+30,...supplies[Math.floor(Math.random()*supplies.length)]});next=1.35+Math.random()*.55;}obstacles.forEach(o=>o.x-=speed*dt);obstacles=obstacles.filter(o=>o.x+o.w>0);scoreLabel.textContent=Math.floor(elapsed*10);if(obstacles.some(o=>109>o.x+3&&82<o.x+o.w-3&&height<o.h-5)){finish();return;}draw();frame=requestAnimationFrame(tick);}
+function run(){mode='running';document.body.dataset.mode=mode;last=performance.now();pauseButton.disabled=false;pauseButton.textContent='Pause';jumpButton.textContent='Resume';status.textContent='Keep hopping! Tap or press Space to clear the desk supplies.';cancelAnimationFrame(frame);frame=requestAnimationFrame(tick);}
 function jump(){if(mode==='paused'){run();return;}if(mode==='ready'||mode==='over'){height=0;velocity=0;elapsed=0;obstacles=[];next=1.4;scoreLabel.textContent='0';run();}if(height===0)velocity=610;}
-function pause(){if(mode==='running'){mode='paused';document.body.dataset.mode=mode;title.textContent='Take Your Time.';hint.textContent='Your run is right here.';jumpButton.textContent='Resume';cancelAnimationFrame(frame);pauseButton.textContent='Resume';status.textContent='Paused. Resume whenever you’re ready.';draw();}else if(mode==='paused')run();}
+function pause(){if(mode==='running'){mode='paused';document.body.dataset.mode=mode;title.textContent='Paused';hint.textContent='';jumpButton.textContent='Resume';cancelAnimationFrame(frame);pauseButton.textContent='Resume';status.textContent='Paused. Resume whenever you’re ready.';draw();}else if(mode==='paused')run();}
 jumpButton.addEventListener('click',jump);pauseButton.addEventListener('click',pause);canvas.addEventListener('pointerdown',e=>{e.preventDefault();canvas.focus();jump();});document.addEventListener('keydown',e=>{if(e.repeat||e.target.closest('button,a'))return;if(e.code==='Space'||e.code==='ArrowUp'||e.key===' '||e.key==='ArrowUp'){e.preventDefault();jump();}if(e.code==='KeyP'||e.key.toLowerCase()==='p')pause();});document.addEventListener('visibilitychange',()=>{if(document.hidden&&mode==='running')pause();});const retry=document.getElementById('retry'),fallback=location.pathname!=='/offline.html',connection=document.getElementById('connection');
 if(fallback){retry.href=location.pathname+location.search+location.hash;retry.textContent='← Try Again';retry.setAttribute('aria-label','Try loading the website again');retry.addEventListener('click',e=>{e.preventDefault();location.reload();});}
 function connectionHint(){connection.textContent=fallback?(navigator.onLine?'The page couldn’t load. Play while you wait.':'Offline? There’s still time for a run.') : (!navigator.onLine?'Offline? You can still play.':'');}
