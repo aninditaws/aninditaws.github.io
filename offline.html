@@ -9,7 +9,30 @@ let mode='ready',height=0,velocity=0,elapsed=0,obstacles=[],next=1.4,last=0,fram
 function resize(){W=Math.max(420,innerWidth);H=Math.max(320,innerHeight);ground=Math.round(H*.72);const dpr=Math.min(devicePixelRatio||1,2);canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);if(mode==='running')pause();draw();}
 const title=document.getElementById('title'),hint=document.getElementById('hint');
 function draw(){ctx.clearRect(0,0,W,H);ctx.fillStyle='#eaf7fb';ctx.fillRect(0,0,W,H);ctx.fillStyle='#d8edf4';ctx.fillRect(0,ground,H+W,H-ground);ctx.strokeStyle='#b9dce9';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,ground);ctx.lineTo(W,ground);ctx.stroke();
-const y=ground-height;ctx.fillStyle='#d93699';ctx.fillRect(80,y-46,29,33);ctx.fillRect(98,y-68,37,30);ctx.fillRect(70,y-33,17,13);ctx.fillRect(62,y-43,10,21);ctx.fillRect(105,y-28,16,7);const step=mode==='running'&&height===0?Math.floor(elapsed*10)%2*5:0;ctx.fillRect(82,y-15,9,15-step);ctx.fillRect(99,y-15,9,10+step);ctx.fillStyle='#fff';ctx.fillRect(121,y-62,6,6);ctx.fillStyle='#103242';ctx.fillRect(124,y-62,3,4);
+// Quiet stationery-like doodles sit outside the jumping lane.
+ctx.save();ctx.strokeStyle='#c2e0eb';ctx.lineWidth=2;ctx.lineCap='round';
+function cloud(x,y,size){ctx.beginPath();ctx.moveTo(x,y);ctx.bezierCurveTo(x-12*size,y,x-12*size,y-18*size,x+2*size,y-18*size);ctx.bezierCurveTo(x+5*size,y-42*size,x+36*size,y-42*size,x+42*size,y-20*size);ctx.bezierCurveTo(x+64*size,y-26*size,x+72*size,y,x+54*size,y);ctx.closePath();ctx.stroke();}
+cloud(W*.17,H*.17,.7);cloud(W*.83,H*.19,.95);
+// A small hand-drawn loop, like the doodles on Anin’s portfolio.
+if(W>600){ctx.beginPath();ctx.moveTo(W*.87,ground-158);ctx.bezierCurveTo(W*.87+38,ground-186,W*.87+58,ground-142,W*.87+27,ground-142);ctx.bezierCurveTo(W*.87+7,ground-142,W*.87+12,ground-166,W*.87+36,ground-160);ctx.stroke();}
+ctx.strokeStyle='#e9c1d8';const sx=W*.75,sy=ground+(H-ground)*.45;
+ctx.beginPath();ctx.moveTo(sx-17,sy-4);ctx.lineTo(sx+17,sy+3);ctx.moveTo(sx-17,sy+7);ctx.lineTo(sx+17,sy+14);ctx.stroke();
+ctx.fillStyle='#b8dce8';for(let i=0;i<7;i++){ctx.beginPath();ctx.arc(W*.15+i*13,ground+(H-ground)*.5+(i%2)*7,1.5,0,Math.PI*2);ctx.fill();}ctx.restore();
+const y=ground-height;
+// Grounded shadow and soft silhouette; the collision box is unchanged.
+ctx.fillStyle='rgba(56,113,137,.10)';ctx.beginPath();ctx.ellipse(98,ground+4,Math.max(15,29-height*.06),4,0,0,Math.PI*2);ctx.fill();
+ctx.save();ctx.fillStyle='#d93699';ctx.strokeStyle='#ae277b';ctx.lineWidth=1.5;ctx.lineJoin='round';
+ctx.beginPath();ctx.moveTo(84,y-32);ctx.quadraticCurveTo(65,y-22,61,y-42);ctx.quadraticCurveTo(53,y-17,82,y-15);ctx.closePath();ctx.fill();
+// Three little back plates.
+ctx.fillStyle='#f0a4cc';for(let i=0;i<3;i++){ctx.beginPath();ctx.moveTo(79+i*2,y-25-i*10);ctx.lineTo(72+i*2,y-31-i*10);ctx.lineTo(83+i*2,y-36-i*10);ctx.closePath();ctx.fill();}
+ctx.fillStyle='#d93699';ctx.beginPath();ctx.roundRect(79,y-46,34,38,14);ctx.fill();ctx.beginPath();ctx.roundRect(94,y-70,43,35,13);ctx.fill();
+ctx.fillStyle='#f8cce3';ctx.beginPath();ctx.ellipse(101,y-27,10,14,0,0,Math.PI*2);ctx.fill();
+const step=mode==='running'&&height===0?Math.sin(elapsed*16)*3:0;
+ctx.fillStyle='#d93699';ctx.beginPath();ctx.roundRect(81,y-17,13,17-step,5);ctx.roundRect(101,y-17,13,17+step,5);ctx.fill();
+ctx.strokeStyle='#ae277b';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(110,y-31);ctx.quadraticCurveTo(115,y-25,120,y-29);ctx.stroke();
+ctx.fillStyle='#103242';ctx.beginPath();ctx.ellipse(122,y-56,3.2,4.3,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(123,y-57.5,1.1,0,Math.PI*2);ctx.fill();
+ctx.fillStyle='#f5a2c9';ctx.beginPath();ctx.ellipse(128,y-47,4.8,2.8,-.2,0,Math.PI*2);ctx.fill();
+ctx.strokeStyle='#103242';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(130,y-51,3,0.25,1.7);ctx.stroke();ctx.restore();
 obstacles.forEach(o=>{ctx.fillStyle='#103242';ctx.fillRect(o.x,ground-o.h,o.w,o.h);ctx.fillStyle='#fff';ctx.fillRect(o.x+6,ground-o.h+4,o.w-9,o.h-8);ctx.fillStyle='#f0abd1';ctx.fillRect(o.x+10,ground-o.h+12,o.w-17,6);ctx.strokeStyle='#96c5d6';for(let j=25;j<o.h-5;j+=8){ctx.beginPath();ctx.moveTo(o.x+10,ground-o.h+j);ctx.lineTo(o.x+o.w-6,ground-o.h+j);ctx.stroke();}});
 }
 function finish(){mode='over';document.body.dataset.mode=mode;title.textContent='One More Run?';hint.textContent='Score '+Math.floor(elapsed*10)+' — you’ve got this.';pauseButton.disabled=true;jumpButton.textContent='Play Again';const score=Math.floor(elapsed*10);best=Math.max(best,score);bestLabel.textContent=best;try{localStorage.setItem('anin-dino-best',String(best));}catch{}status.textContent='You scored '+score+'. Tap Play Again for another try.';draw();}
