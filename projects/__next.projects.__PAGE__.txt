@@ -2,58 +2,59 @@
 2:I[7121,[],"$1"]
 3:"$Sreact.fragment"
 4:"static/chunks/500-fc3b64d9ff4a32a7.js"
-5:"static/chunks/437-0f1f00a941b2a3b0.js"
-6:"static/chunks/319-9cf0d35ec6965f43.js"
-7:"static/chunks/591-81e518571cf55394.js"
-8:"static/chunks/525-09b80347203dd39c.js"
-9:"static/chunks/664-95277a7f30d6e029.js"
-a:"static/chunks/app/page-94a1fcc7e4b48799.js"
-b:I[8515,["500","$4","437","$5","319","$6","591","$7","525","$8","664","$9","974","$a"],"MotionProvider"]
-c:I[8515,["500","$4","437","$5","319","$6","591","$7","525","$8","664","$9","974","$a"],"CursorSpark"]
-d:"static/chunks/app/layout-1906a1228c10cabe.js"
-e:I[4517,["500","$4","319","$6","177","$d"],"Nav"]
-f:I[7121,[],""]
-10:I[4581,[],""]
-11:"static/chunks/app/projects/page-8f266ed3983febf0.js"
-12:I[8500,["500","$4","437","$5","319","$6","591","$7","525","$8","893","$11"],""]
-19:I[3525,["500","$4","437","$5","319","$6","591","$7","525","$8","893","$11"],"ProjectLibrary"]
-2b:"ViewportBoundary"
-2c:I[484,[],"$2b"]
-2d:"MetadataBoundary"
-2e:I[484,[],"$2d"]
-2f:"$Sreact.suspense"
-30:I[6869,[],"IconMark"]
+5:"static/chunks/319-9cf0d35ec6965f43.js"
+6:"static/chunks/app/layout-e12931cba97e0cad.js"
+7:I[2027,["500","$4","319","$5","177","$6"],"OfflineSupport"]
+8:"static/chunks/437-0f1f00a941b2a3b0.js"
+9:"static/chunks/591-81e518571cf55394.js"
+a:"static/chunks/525-09b80347203dd39c.js"
+b:"static/chunks/664-95277a7f30d6e029.js"
+c:"static/chunks/app/page-94a1fcc7e4b48799.js"
+d:I[8515,["500","$4","437","$8","319","$5","591","$9","525","$a","664","$b","974","$c"],"MotionProvider"]
+e:I[8515,["500","$4","437","$8","319","$5","591","$9","525","$a","664","$b","974","$c"],"CursorSpark"]
+f:I[4517,["500","$4","319","$5","177","$6"],"Nav"]
+10:I[7121,[],""]
+11:I[4581,[],""]
+12:"static/chunks/app/projects/page-8f266ed3983febf0.js"
+13:I[8500,["500","$4","437","$8","319","$5","591","$9","525","$a","893","$12"],""]
+1a:I[3525,["500","$4","437","$8","319","$5","591","$9","525","$a","893","$12"],"ProjectLibrary"]
+2c:"ViewportBoundary"
+2d:I[484,[],"$2c"]
+2e:"MetadataBoundary"
+2f:I[484,[],"$2e"]
+30:"$Sreact.suspense"
+31:I[6869,[],"IconMark"]
 :HL["/_next/static/css/20bca64e6a8c7dee.css","style"]
 :HL["/_next/static/css/126e79052c8f574f.css","style"]
-14:X
-17:X
-17:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"children":["$","div",null,{"className":"library-page page-width","children":[["$","$L12",null,{"href":"/#projects","className":"text-link library-back","children":"← Back to featured work"}],["$","header",null,{"className":"library-heading","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow section-kicker","children":"The complete collection"}],["$","h1",null,{"children":"All the work."}],["$","p",null,{"children":["Apps, data, design and the thinking behind them.",["$","br",null,{}],"Open a project for its screens, story and original work."]}]]}],["$","div",null,{"className":"library-tally","children":[["$","strong",null,{"children":28}],["$","span",null,{"children":[["$","span",null,{"children":"projects"}],["$","span",null,{"children":[21," public repositories"]}],["$","span",null,{"children":[13," portfolio reports"]}]]}]]}]]}],["$","$L19",null,{}],["$","section",null,{"className":"project-page-index","aria-labelledby":"project-stories-title","children":[["$","h2",null,{"id":"project-stories-title","children":"Project stories"}],["$","p",null,{"children":"Read the background, contribution and result for each project."}],["$","ul",null,{"children":[["$","li","retail-bi",{"children":["$","$L12",null,{"href":"/projects/retail-bi/","children":"Retail Inventory Intelligence"}]}],["$","li","hology",{"children":["$","$L12",null,{"href":"/projects/hology/","children":"Hology: Marketplace Insights"}]}],["$","li","stock-data-etl",{"children":["$","$L12",null,{"href":"/projects/stock-data-etl/","children":"Indonesian Stock Data ETL"}]}],["$","li","pywhiz",{"children":["$","$L12",null,{"href":"/projects/pywhiz/","children":"PyWhiz Mobile"}]}],["$","li","phishing-classifier",{"children":["$","$L12",null,{"href":"/projects/phishing-classifier/","children":"Phishing URL Classifier"}]}],["$","li","vitalbites",{"children":["$","$L12",null,{"href":"/projects/vitalbites/","children":"VitalBites"}]}],["$","li","eventura",{"children":["$","$L12",null,{"href":"/projects/eventura/","children":"Eventura"}]}],["$","li","bandung-mobility",{"children":["$","$L12",null,{"href":"/projects/bandung-mobility/","children":"Bandung Traffic-Risk Data Product"}]}],["$","li","kartika-sari",{"children":["$","$L12",null,{"href":"/projects/kartika-sari/","children":"Kartika Sari Personalization Concept"}]}],["$","li","janji-jiwa",{"children":["$","$L12",null,{"href":"/projects/janji-jiwa/","children":"Janji Jiwa Project Plan"}]}],["$","li","pcms",{"children":["$","$L12",null,{"href":"/projects/pcms/","children":"Purwa Caraka Requirements Studies"}]}],["$","li","restu-mande",{"children":["$","$L12",null,{"href":"/projects/restu-mande/","children":"Restu Mande Inventory Model"}]}],["$","li","klinik-pintar",{"children":["$","$L12",null,{"href":"/projects/klinik-pintar/","children":"Klinik Pintar Resource Strategy"}]}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]]}]]}]}],null,"$L29"]}],"p":"$@2a","v":null,"s":"$14"}}]]
-15:[["children",{"s":"projects","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"p":"$@16","v":"$17","s":"$14"},"c":"$Q18"}]]
-0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L2",null,{"loading":[["$","main","l",{"id":"main-content","className":"page-loading","aria-busy":"true","children":[["$","span",null,{"aria-hidden":"true","children":"✦"}],["$","p",null,{"role":"status","children":"Opening Anin’s desk…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/20bca64e6a8c7dee.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/126e79052c8f574f.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"className":"arrival-screen","aria-hidden":"true","children":[["$","div",null,{"className":"arrival-mark","children":["anin",["$","span",null,{"children":"."}],["$","i",null,{"children":"✦"}]]}],["$","span",null,{"className":"arrival-orbit","aria-hidden":"true","children":"✦"}]]}],["$","$Lb",null,{"children":[["$","$Lc",null,{}],["$","$Le",null,{}],["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"page-width case-study","children":[["$","header",null,{"className":"case-header","children":[["$","p",null,{"className":"eyebrow","children":"404 / PAGE NOT FOUND"}],["$","h1",null,{"children":"Let’s find your way back."}],["$","p",null,{"className":"case-deck","children":"The page you’re looking for isn’t here. You can return to my CV and selected projects below."}]]}],["$","$L12",null,{"href":"/","className":"button button-solid","children":["Back to portfolio ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],[]]}]]}]]}]}]]}]}],"p":"$@13","v":null,"s":"$14"},"c":"$Q15"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"All projects | Anindita Widya Santoso"}],["$","meta","1",{"name":"description","content":"Explore Anindita’s apps, data projects, UX prototypes and business studies, with original screens, reports and public GitHub repositories."}],["$","link","2",{"rel":"author","href":"https://aninditaws.github.io"}],["$","meta","3",{"name":"author","content":"Anindita Widya Santoso"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://aninditaws.github.io/projects/"}],["$","meta","6",{"property":"og:title","content":"All projects — Anindita Widya Santoso"}],["$","meta","7",{"property":"og:description","content":"Explore Anindita’s apps, data projects, UX prototypes and business studies, with original screens, reports and public GitHub repositories."}],["$","meta","8",{"property":"og:url","content":"https://aninditaws.github.io/projects/"}],["$","meta","9",{"property":"og:image","content":"https://aninditaws.github.io/social-preview.jpg"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Anindita Widya Santoso"}],["$","meta","12",{"name":"twitter:description","content":"Anindita Widya Santoso (Anin), product manager and ITB graduate. Explore projects in data analytics, data science, software engineering and team leadership."}],["$","meta","13",{"name":"twitter:image","content":"https://aninditaws.github.io/social-preview.jpg"}],["$","link","14",{"rel":"icon","href":"/icon.svg"}],["$","link","15",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L30","16",{}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$14"}},"a":"$@32","u":"$@33","b":"HzYoIwYGfIQfGYKS_tsHs"}
-34:I[484,[],"OutletBoundary"]
-1a:["$","li","spotify",{"children":["$","$L12",null,{"href":"/projects/spotify/","children":"Spotify Operations Analysis"}]}]
-1b:["$","li","absah",{"children":["$","$L12",null,{"href":"/projects/absah/","children":"PT Absah Organizational Analysis"}]}]
-1c:["$","li","investly",{"children":["$","$L12",null,{"href":"/projects/investly/","children":"Investly"}]}]
-1d:["$","li","bingo",{"children":["$","$L12",null,{"href":"/projects/bingo/","children":"BinGo"}]}]
-1e:["$","li","comfile",{"children":["$","$L12",null,{"href":"/projects/comfile/","children":"ComFile"}]}]
-1f:["$","li","i-rent",{"children":["$","$L12",null,{"href":"/projects/i-rent/","children":"I-Rent"}]}]
-20:["$","li","pywhiz-web",{"children":["$","$L12",null,{"href":"/projects/pywhiz-web/","children":"PyWhiz Web"}]}]
-21:["$","li","questionnaire-eda",{"children":["$","$L12",null,{"href":"/projects/questionnaire-eda/","children":"Questionnaire Exploratory Analysis"}]}]
-22:["$","li","dna-analysis",{"children":["$","$L12",null,{"href":"/projects/dna-analysis/","children":"DNA Mutation Analysis"}]}]
-23:["$","li","magic-cube",{"children":["$","$L12",null,{"href":"/projects/magic-cube/","children":"Diagonal Magic Cube Solver"}]}]
-24:["$","li","focus-timer",{"children":["$","$L12",null,{"href":"/projects/focus-timer/","children":"Focus Timer"}]}]
-25:["$","li","udp-chat",{"children":["$","$L12",null,{"href":"/projects/udp-chat/","children":"UDP Chat Application"}]}]
-26:["$","li","michael-vs-lalapan",{"children":["$","$L12",null,{"href":"/projects/michael-vs-lalapan/","children":"Michael vs. Lalapan"}]}]
-27:["$","li","candibuilder",{"children":["$","$L12",null,{"href":"/projects/candibuilder/","children":"CandiBuilder"}]}]
-28:["$","li","wayangwave",{"children":["$","$L12",null,{"href":"/projects/wayangwave/","children":"WayangWave"}]}]
-29:["$","$L34",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-14:300
-35:null
-33:true
-14:C
-32:0
-16:"$undefined"
-13:"$undefined"
-31:"$undefined"
-2a:"$undefined"
+15:X
+18:X
+18:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"children":["$","div",null,{"className":"library-page page-width","children":[["$","$L13",null,{"href":"/#projects","className":"text-link library-back","children":"← Back to featured work"}],["$","header",null,{"className":"library-heading","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow section-kicker","children":"The complete collection"}],["$","h1",null,{"children":"All the work."}],["$","p",null,{"children":["Apps, data, design and the thinking behind them.",["$","br",null,{}],"Open a project for its screens, story and original work."]}]]}],["$","div",null,{"className":"library-tally","children":[["$","strong",null,{"children":28}],["$","span",null,{"children":[["$","span",null,{"children":"projects"}],["$","span",null,{"children":[21," public repositories"]}],["$","span",null,{"children":[13," portfolio reports"]}]]}]]}]]}],["$","$L1a",null,{}],["$","section",null,{"className":"project-page-index","aria-labelledby":"project-stories-title","children":[["$","h2",null,{"id":"project-stories-title","children":"Project stories"}],["$","p",null,{"children":"Read the background, contribution and result for each project."}],["$","ul",null,{"children":[["$","li","retail-bi",{"children":["$","$L13",null,{"href":"/projects/retail-bi/","children":"Retail Inventory Intelligence"}]}],["$","li","hology",{"children":["$","$L13",null,{"href":"/projects/hology/","children":"Hology: Marketplace Insights"}]}],["$","li","stock-data-etl",{"children":["$","$L13",null,{"href":"/projects/stock-data-etl/","children":"Indonesian Stock Data ETL"}]}],["$","li","pywhiz",{"children":["$","$L13",null,{"href":"/projects/pywhiz/","children":"PyWhiz Mobile"}]}],["$","li","phishing-classifier",{"children":["$","$L13",null,{"href":"/projects/phishing-classifier/","children":"Phishing URL Classifier"}]}],["$","li","vitalbites",{"children":["$","$L13",null,{"href":"/projects/vitalbites/","children":"VitalBites"}]}],["$","li","eventura",{"children":["$","$L13",null,{"href":"/projects/eventura/","children":"Eventura"}]}],["$","li","bandung-mobility",{"children":["$","$L13",null,{"href":"/projects/bandung-mobility/","children":"Bandung Traffic-Risk Data Product"}]}],["$","li","kartika-sari",{"children":["$","$L13",null,{"href":"/projects/kartika-sari/","children":"Kartika Sari Personalization Concept"}]}],["$","li","janji-jiwa",{"children":["$","$L13",null,{"href":"/projects/janji-jiwa/","children":"Janji Jiwa Project Plan"}]}],["$","li","pcms",{"children":["$","$L13",null,{"href":"/projects/pcms/","children":"Purwa Caraka Requirements Studies"}]}],["$","li","restu-mande",{"children":["$","$L13",null,{"href":"/projects/restu-mande/","children":"Restu Mande Inventory Model"}]}],["$","li","klinik-pintar",{"children":["$","$L13",null,{"href":"/projects/klinik-pintar/","children":"Klinik Pintar Resource Strategy"}]}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]]}]]}]}],null,"$L2a"]}],"p":"$@2b","v":null,"s":"$15"}}]]
+16:[["children",{"s":"projects","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@17","v":"$18","s":"$15"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L2",null,{"loading":[["$","main","l",{"id":"main-content","className":"page-loading","aria-busy":"true","children":[["$","span",null,{"aria-hidden":"true","children":"✦"}],["$","p",null,{"role":"status","children":"Opening Anin’s desk…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/20bca64e6a8c7dee.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/126e79052c8f574f.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L7",null,{}],["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"className":"arrival-screen","aria-hidden":"true","children":[["$","div",null,{"className":"arrival-mark","children":["anin",["$","span",null,{"children":"."}],["$","i",null,{"children":"✦"}]]}],["$","span",null,{"className":"arrival-orbit","aria-hidden":"true","children":"✦"}]]}],["$","$Ld",null,{"children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"page-width case-study","children":[["$","header",null,{"className":"case-header","children":[["$","p",null,{"className":"eyebrow","children":"404 / PAGE NOT FOUND"}],["$","h1",null,{"children":"Let’s find your way back."}],["$","p",null,{"className":"case-deck","children":"The page you’re looking for isn’t here. You can return to my CV and selected projects below."}]]}],["$","$L13",null,{"href":"/","className":"button button-solid","children":["Back to portfolio ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],[]]}]]}]]}]}]]}]}],"p":"$@14","v":null,"s":"$15"},"c":"$Q16"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"All projects | Anindita Widya Santoso"}],["$","meta","1",{"name":"description","content":"Explore Anindita’s apps, data projects, UX prototypes and business studies, with original screens, reports and public GitHub repositories."}],["$","link","2",{"rel":"author","href":"https://aninditaws.github.io"}],["$","meta","3",{"name":"author","content":"Anindita Widya Santoso"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://aninditaws.github.io/projects/"}],["$","meta","6",{"property":"og:title","content":"All projects — Anindita Widya Santoso"}],["$","meta","7",{"property":"og:description","content":"Explore Anindita’s apps, data projects, UX prototypes and business studies, with original screens, reports and public GitHub repositories."}],["$","meta","8",{"property":"og:url","content":"https://aninditaws.github.io/projects/"}],["$","meta","9",{"property":"og:image","content":"https://aninditaws.github.io/social-preview.jpg"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Anindita Widya Santoso"}],["$","meta","12",{"name":"twitter:description","content":"Anindita Widya Santoso (Anin), product manager and ITB graduate. Explore projects in data analytics, data science, software engineering and team leadership."}],["$","meta","13",{"name":"twitter:image","content":"https://aninditaws.github.io/social-preview.jpg"}],["$","link","14",{"rel":"icon","href":"/icon.svg"}],["$","link","15",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L31","16",{}]]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$15"}},"a":"$@33","u":"$@34","b":"ZAQrg6K_AW_IjRX45zPZf"}
+35:I[484,[],"OutletBoundary"]
+1b:["$","li","spotify",{"children":["$","$L13",null,{"href":"/projects/spotify/","children":"Spotify Operations Analysis"}]}]
+1c:["$","li","absah",{"children":["$","$L13",null,{"href":"/projects/absah/","children":"PT Absah Organizational Analysis"}]}]
+1d:["$","li","investly",{"children":["$","$L13",null,{"href":"/projects/investly/","children":"Investly"}]}]
+1e:["$","li","bingo",{"children":["$","$L13",null,{"href":"/projects/bingo/","children":"BinGo"}]}]
+1f:["$","li","comfile",{"children":["$","$L13",null,{"href":"/projects/comfile/","children":"ComFile"}]}]
+20:["$","li","i-rent",{"children":["$","$L13",null,{"href":"/projects/i-rent/","children":"I-Rent"}]}]
+21:["$","li","pywhiz-web",{"children":["$","$L13",null,{"href":"/projects/pywhiz-web/","children":"PyWhiz Web"}]}]
+22:["$","li","questionnaire-eda",{"children":["$","$L13",null,{"href":"/projects/questionnaire-eda/","children":"Questionnaire Exploratory Analysis"}]}]
+23:["$","li","dna-analysis",{"children":["$","$L13",null,{"href":"/projects/dna-analysis/","children":"DNA Mutation Analysis"}]}]
+24:["$","li","magic-cube",{"children":["$","$L13",null,{"href":"/projects/magic-cube/","children":"Diagonal Magic Cube Solver"}]}]
+25:["$","li","focus-timer",{"children":["$","$L13",null,{"href":"/projects/focus-timer/","children":"Focus Timer"}]}]
+26:["$","li","udp-chat",{"children":["$","$L13",null,{"href":"/projects/udp-chat/","children":"UDP Chat Application"}]}]
+27:["$","li","michael-vs-lalapan",{"children":["$","$L13",null,{"href":"/projects/michael-vs-lalapan/","children":"Michael vs. Lalapan"}]}]
+28:["$","li","candibuilder",{"children":["$","$L13",null,{"href":"/projects/candibuilder/","children":"CandiBuilder"}]}]
+29:["$","li","wayangwave",{"children":["$","$L13",null,{"href":"/projects/wayangwave/","children":"WayangWave"}]}]
+2a:["$","$L35",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+15:300
+36:null
+34:true
+15:C
+33:0
+17:"$undefined"
+14:"$undefined"
+32:"$undefined"
+2b:"$undefined"
