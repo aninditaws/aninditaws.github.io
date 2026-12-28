@@ -2,18 +2,18 @@
 2:"static/chunks/500-4af1453abe7ff604.js"
 3:"static/chunks/662-6ad515de9d4b4174.js"
 4:"static/chunks/102-71c1b0f9d7f12972.js"
-5:"static/chunks/app/layout-4b42037945ad2083.js"
+5:"static/chunks/app/layout-0e360eff0f3312e3.js"
 6:I[2027,["500","$2","662","$3","102","$4","177","$5"],"OfflineSupport"]
 7:"static/chunks/437-0f1f00a941b2a3b0.js"
 8:"static/chunks/302-370f724142eeadc1.js"
-9:"static/chunks/716-62cb376e82ab6b29.js"
-a:"static/chunks/app/page-b3870d96799463f1.js"
-b:I[8515,["500","$2","437","$7","302","$8","662","$3","716","$9","974","$a"],"MotionProvider"]
-c:I[8515,["500","$2","437","$7","302","$8","662","$3","716","$9","974","$a"],"CursorSpark"]
+9:"static/chunks/181-9626c08c57d63f2f.js"
+a:"static/chunks/app/page-fcfc35eadd6779fb.js"
+b:I[8515,["500","$2","437","$7","302","$8","662","$3","181","$9","974","$a"],"MotionProvider"]
+c:I[8515,["500","$2","437","$7","302","$8","662","$3","181","$9","974","$a"],"CursorSpark"]
 d:I[1861,["500","$2","662","$3","102","$4","177","$5"],"Nav"]
 e:I[7121,[],""]
 f:I[4581,[],""]
-10:I[8500,["500","$2","437","$7","302","$8","662","$3","716","$9","974","$a"],""]
+10:I[8500,["500","$2","437","$7","302","$8","662","$3","181","$9","974","$a"],""]
 14:I[484,[],"OutletBoundary"]
 15:"$Sreact.suspense"
 17:"ViewportBoundary"
@@ -21,13 +21,13 @@ f:I[4581,[],""]
 1a:"MetadataBoundary"
 1b:I[484,[],"$1a"]
 1d:I[7123,[],"default",1]
-:HL["/_next/static/css/ec85183a7aab6282.css","style"]
+:HL["/_next/static/css/9a54bc4282c2fe09.css","style"]
 :HL["/_next/static/css/a912853a9130ba80.css","style"]
-:HL["/fonts/HankenGrotesk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/HankenGrotesk-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 12:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"page-width case-study","children":[["$","header",null,{"className":"case-header","children":[["$","p",null,{"className":"eyebrow","children":"404 / PAGE NOT FOUND"}],["$","h1",null,{"children":"Let’s find your way back."}],["$","p",null,{"className":"case-deck","children":"The page you’re looking for isn’t here. You can return to my CV and selected projects below."}]]}],["$","$L10",null,{"href":"/","className":"button button-solid","children":["Back to portfolio ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],null,["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
-0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ec85183a7aab6282.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/a912853a9130ba80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"className":"arrival-screen","aria-hidden":"true","children":[["$","div",null,{"className":"arrival-mark","children":["anin",["$","span",null,{"children":"."}],["$","i",null,{"children":"✦"}]]}],["$","span",null,{"className":"arrival-orbit","aria-hidden":"true","children":"✦"}]]}],["$","$Lb",null,{"children":[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"page-width case-study","children":[["$","header",null,{"className":"case-header","children":[["$","p",null,{"className":"eyebrow","children":"404 / PAGE NOT FOUND"}],["$","h1",null,{"children":"Let’s find your way back."}],["$","p",null,{"className":"case-deck","children":"The page you’re looking for isn’t here. You can return to my CV and selected projects below."}]]}],["$","$L10",null,{"href":"/","className":"button button-solid","children":["Back to portfolio ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"4AbVf-mdgJeP5rdh6wWPt"}
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9a54bc4282c2fe09.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/a912853a9130ba80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"className":"arrival-screen","aria-hidden":"true","children":[["$","div",null,{"className":"arrival-mark","children":["anin",["$","span",null,{"children":"."}],["$","i",null,{"children":"✦"}]]}],["$","span",null,{"className":"arrival-orbit","aria-hidden":"true","children":"✦"}]]}],["$","$Lb",null,{"children":[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","tabIndex":-1,"className":"page-width case-study","children":[["$","header",null,{"className":"case-header","children":[["$","p",null,{"className":"eyebrow","children":"404 / PAGE NOT FOUND"}],["$","h1",null,{"children":"Let’s find your way back."}],["$","p",null,{"className":"case-deck","children":"The page you’re looking for isn’t here. You can return to my CV and selected projects below."}]]}],["$","$L10",null,{"href":"/","className":"button button-solid","children":["Back to portfolio ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"3QLOzY-ripl5QwXP0ZoH6"}
 12:C
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 1e:I[6869,[],"IconMark"]
