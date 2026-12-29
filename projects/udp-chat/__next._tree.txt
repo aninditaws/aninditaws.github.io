@@ -1,7 +1,7 @@
-:HL["/_next/static/css/9a54bc4282c2fe09.css","style"]
-:HL["/_next/static/css/a912853a9130ba80.css","style"]
+:HL["/_next/static/css/970adaabfe532c43.css","style"]
+:HL["/_next/static/css/86b4632f3002815f.css","style"]
 :HL["/fonts/HankenGrotesk-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"udp-chat","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":262240,"c":"$Q2"}]]
-0:{"b":"3QLOzY-ripl5QwXP0ZoH6","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"7vSsVH4gGR8KRZeVNIzHf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

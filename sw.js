@@ -1,4 +1,4 @@
-const CACHE = "anin-offline-88c04203d58de273";
+const CACHE = "anin-offline-29aa76cab7ff32e8";
 const OFFLINE = "/offline.html";
 self.addEventListener("install", (event) => {
   event.waitUntil(
